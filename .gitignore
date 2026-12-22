@@ -47,3 +47,6 @@ supabase/.branches
 
 # but keep the example
 !.env.example
+
+# large media (not part of the app)
+*.mp4
